@@ -523,8 +523,8 @@
         "english": "we",
         "ukrainian": "ми",
         "addedDate": "2026-05-07",
-        "timesStudied": 20,
-        "timesKnown": 8,
+        "timesStudied": 21,
+        "timesKnown": 9,
         "timesUnknown": 12,
         "category": "hard",
         "streak": 2,
@@ -1160,7 +1160,7 @@
       "words_50",
       "sessions_20"
     ],
-    "xp": 8341,
+    "xp": 8347,
     "pinnedIds": [],
     "gameTime": 856
   },
