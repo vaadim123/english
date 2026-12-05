@@ -901,9 +901,9 @@
         "english": "Boat",
         "ukrainian": "човен",
         "addedDate": "2026-06-28",
-        "timesStudied": 8,
+        "timesStudied": 9,
         "timesKnown": 3,
-        "timesUnknown": 5,
+        "timesUnknown": 6,
         "category": "hard",
         "streak": 1
       },
@@ -1160,7 +1160,7 @@
       "words_50",
       "sessions_20"
     ],
-    "xp": 8340,
+    "xp": 8341,
     "pinnedIds": [],
     "gameTime": 856
   },
