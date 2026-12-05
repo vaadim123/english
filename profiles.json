@@ -466,9 +466,9 @@
         "english": "word",
         "ukrainian": "слово",
         "addedDate": "2026-05-04",
-        "timesStudied": 61,
+        "timesStudied": 62,
         "timesKnown": 14,
-        "timesUnknown": 47,
+        "timesUnknown": 48,
         "category": "hard",
         "streak": 0,
         "listed": false
@@ -1160,7 +1160,7 @@
       "words_50",
       "sessions_20"
     ],
-    "xp": 8392,
+    "xp": 8393,
     "pinnedIds": [],
     "gameTime": 856
   },
