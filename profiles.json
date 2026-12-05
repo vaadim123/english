@@ -802,8 +802,8 @@
         "english": "Pig",
         "ukrainian": "свиня",
         "addedDate": "2026-06-28",
-        "timesStudied": 5,
-        "timesKnown": 5,
+        "timesStudied": 6,
+        "timesKnown": 6,
         "timesUnknown": 0,
         "category": "learning",
         "streak": 2
@@ -1160,7 +1160,7 @@
       "words_50",
       "sessions_20"
     ],
-    "xp": 8423,
+    "xp": 8429,
     "pinnedIds": [],
     "gameTime": 856
   },
