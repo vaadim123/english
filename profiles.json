@@ -813,9 +813,9 @@
         "english": "Rabbit",
         "ukrainian": "кролик",
         "addedDate": "2026-06-28",
-        "timesStudied": 15,
+        "timesStudied": 16,
         "timesKnown": 2,
-        "timesUnknown": 13,
+        "timesUnknown": 14,
         "category": "hard",
         "streak": 1
       },
@@ -1160,7 +1160,7 @@
       "words_50",
       "sessions_20"
     ],
-    "xp": 8409,
+    "xp": 8410,
     "pinnedIds": [],
     "gameTime": 856
   },
