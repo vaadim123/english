@@ -373,9 +373,9 @@
         "english": "bicycle",
         "ukrainian": "велосипед",
         "addedDate": "2026-05-04",
-        "timesStudied": 26,
+        "timesStudied": 27,
         "timesKnown": 16,
-        "timesUnknown": 10,
+        "timesUnknown": 11,
         "category": "hard",
         "streak": 2,
         "listed": true
@@ -1160,7 +1160,7 @@
       "words_50",
       "sessions_20"
     ],
-    "xp": 8407,
+    "xp": 8408,
     "pinnedIds": [],
     "gameTime": 856
   },
