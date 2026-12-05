@@ -179,9 +179,9 @@
         "english": "read",
         "ukrainian": "читати",
         "addedDate": "2026-05-04",
-        "timesStudied": 45,
+        "timesStudied": 46,
         "timesKnown": 19,
-        "timesUnknown": 26,
+        "timesUnknown": 27,
         "category": "hard",
         "streak": 2,
         "listed": false
@@ -1160,7 +1160,7 @@
       "words_50",
       "sessions_20"
     ],
-    "xp": 8422,
+    "xp": 8423,
     "pinnedIds": [],
     "gameTime": 856
   },
