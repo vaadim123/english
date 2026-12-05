@@ -713,8 +713,8 @@
         "english": "Grandpa",
         "ukrainian": "дідусь",
         "addedDate": "2026-06-28",
-        "timesStudied": 3,
-        "timesKnown": 3,
+        "timesStudied": 4,
+        "timesKnown": 4,
         "timesUnknown": 0,
         "category": "learning",
         "streak": 2
@@ -1160,7 +1160,7 @@
       "words_50",
       "sessions_20"
     ],
-    "xp": 8394,
+    "xp": 8400,
     "pinnedIds": [],
     "gameTime": 856
   },
