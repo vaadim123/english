@@ -500,9 +500,9 @@
         "english": "she",
         "ukrainian": "вона",
         "addedDate": "2026-05-05",
-        "timesStudied": 17,
+        "timesStudied": 18,
         "timesKnown": 11,
-        "timesUnknown": 6,
+        "timesUnknown": 7,
         "category": "learning",
         "streak": 4,
         "listed": true
@@ -1160,7 +1160,7 @@
       "words_50",
       "sessions_20"
     ],
-    "xp": 8370,
+    "xp": 8371,
     "pinnedIds": [],
     "gameTime": 856
   },
