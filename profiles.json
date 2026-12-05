@@ -702,8 +702,8 @@
         "english": "Grandma",
         "ukrainian": "бабуся",
         "addedDate": "2026-06-28",
-        "timesStudied": 4,
-        "timesKnown": 4,
+        "timesStudied": 5,
+        "timesKnown": 5,
         "timesUnknown": 0,
         "category": "learning",
         "streak": 2
@@ -1160,7 +1160,7 @@
       "words_50",
       "sessions_20"
     ],
-    "xp": 8435,
+    "xp": 8441,
     "pinnedIds": [],
     "gameTime": 856
   },
