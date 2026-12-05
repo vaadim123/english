@@ -591,8 +591,8 @@
         "english": "doll",
         "ukrainian": "лялька",
         "addedDate": "2026-05-07",
-        "timesStudied": 10,
-        "timesKnown": 7,
+        "timesStudied": 11,
+        "timesKnown": 8,
         "timesUnknown": 3,
         "category": "hard",
         "streak": 2
@@ -1160,7 +1160,7 @@
       "words_50",
       "sessions_20"
     ],
-    "xp": 8383,
+    "xp": 8392,
     "pinnedIds": [],
     "gameTime": 856
   },
