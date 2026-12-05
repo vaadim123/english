@@ -824,8 +824,8 @@
         "english": "Bear",
         "ukrainian": "ведмідь",
         "addedDate": "2026-06-28",
-        "timesStudied": 7,
-        "timesKnown": 3,
+        "timesStudied": 8,
+        "timesKnown": 4,
         "timesUnknown": 4,
         "category": "hard",
         "streak": 0
@@ -1160,7 +1160,7 @@
       "words_50",
       "sessions_20"
     ],
-    "xp": 8377,
+    "xp": 8383,
     "pinnedIds": [],
     "gameTime": 856
   },
