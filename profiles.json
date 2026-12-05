@@ -385,9 +385,9 @@
         "english": "walk",
         "ukrainian": "ходити",
         "addedDate": "2026-05-04",
-        "timesStudied": 48,
+        "timesStudied": 49,
         "timesKnown": 16,
-        "timesUnknown": 32,
+        "timesUnknown": 33,
         "category": "hard",
         "streak": 0,
         "listed": true
@@ -1160,7 +1160,7 @@
       "words_50",
       "sessions_20"
     ],
-    "xp": 8393,
+    "xp": 8394,
     "pinnedIds": [],
     "gameTime": 856
   },
