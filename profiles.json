@@ -912,8 +912,8 @@
         "english": "Hat",
         "ukrainian": "шапка",
         "addedDate": "2026-06-28",
-        "timesStudied": 7,
-        "timesKnown": 2,
+        "timesStudied": 8,
+        "timesKnown": 3,
         "timesUnknown": 5,
         "category": "hard",
         "streak": 0
@@ -1160,7 +1160,7 @@
       "words_50",
       "sessions_20"
     ],
-    "xp": 8348,
+    "xp": 8354,
     "pinnedIds": [],
     "gameTime": 856
   },
