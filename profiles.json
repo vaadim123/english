@@ -409,9 +409,9 @@
         "english": "children",
         "ukrainian": "діти(дітей)",
         "addedDate": "2026-05-04",
-        "timesStudied": 26,
+        "timesStudied": 27,
         "timesKnown": 13,
-        "timesUnknown": 13,
+        "timesUnknown": 14,
         "category": "learning",
         "streak": 2,
         "listed": true
@@ -1160,7 +1160,7 @@
       "words_50",
       "sessions_20"
     ],
-    "xp": 8408,
+    "xp": 8409,
     "pinnedIds": [],
     "gameTime": 856
   },
