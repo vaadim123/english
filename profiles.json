@@ -669,8 +669,8 @@
         "english": "milk",
         "ukrainian": "молоко",
         "addedDate": "2026-05-07",
-        "timesStudied": 10,
-        "timesKnown": 9,
+        "timesStudied": 11,
+        "timesKnown": 10,
         "timesUnknown": 1,
         "category": "learning",
         "streak": 3
@@ -1160,7 +1160,7 @@
       "words_50",
       "sessions_20"
     ],
-    "xp": 8360,
+    "xp": 8369,
     "pinnedIds": [],
     "gameTime": 856
   },
